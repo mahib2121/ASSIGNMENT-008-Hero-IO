@@ -20,7 +20,7 @@ const AllApps = () => {
             </p>
 
             <Suspense fallback={<p className="text-center">Loading...</p>}>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 justify-items-center">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 p-4 sm:p-6 lg:p-8">
                     {allApps.map(app => (
                         <AppS key={app.id} singleApp={app} />
                     ))}

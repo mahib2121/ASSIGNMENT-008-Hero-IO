@@ -30,7 +30,7 @@ const NavBar = () => {
                         </Link>
                     </li>
                     <li>
-                        <Link to="" className="hover:text-blue-500 transition-colors">
+                        <Link to="/installation" className="hover:text-blue-500 transition-colors">
                             Installation
                         </Link>
                     </li>
