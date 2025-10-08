@@ -1,0 +1,273 @@
+[
+    {
+      "image": "https://cdn.example.com/app1.png",
+      "title": "TaskMaster Pro",
+      "companyName": "ZenSoft Ltd.",
+      "id": 1,
+      "description": "A productivity app designed to help you manage daily tasks efficiently.",
+      "size": 58,
+      "reviews": 8421,
+      "ratingAvg": 4.5,
+      "downloads": 1500000,
+      "ratings": [
+        { "name": "1 star", "count": 210 },
+        { "name": "2 star", "count": 340 },
+        { "name": "3 star", "count": 780 },
+        { "name": "4 star", "count": 2800 },
+        { "name": "5 star", "count": 4291 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app2.png",
+      "title": "FitTrack",
+      "companyName": "Healthify Apps",
+      "id": 2,
+      "description": "Track workouts, calories, and sleep patterns to improve your fitness journey.",
+      "size": 65,
+      "reviews": 10234,
+      "ratingAvg": 4.7,
+      "downloads": 2300000,
+      "ratings": [
+        { "name": "1 star", "count": 180 },
+        { "name": "2 star", "count": 260 },
+        { "name": "3 star", "count": 650 },
+        { "name": "4 star", "count": 2700 },
+        { "name": "5 star", "count": 6444 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app3.png",
+      "title": "PhotoGenie",
+      "companyName": "PixelForge Inc.",
+      "id": 3,
+      "description": "An AI-powered photo editor with filters, effects, and retouching tools.",
+      "size": 72,
+      "reviews": 6750,
+      "ratingAvg": 4.3,
+      "downloads": 1900000,
+      "ratings": [
+        { "name": "1 star", "count": 320 },
+        { "name": "2 star", "count": 440 },
+        { "name": "3 star", "count": 1020 },
+        { "name": "4 star", "count": 2180 },
+        { "name": "5 star", "count": 2790 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app4.png",
+      "title": "BudgetBuddy",
+      "companyName": "FinEdge Solutions",
+      "id": 4,
+      "description": "Smart finance manager app for tracking expenses, budgets, and savings goals.",
+      "size": 49,
+      "reviews": 5600,
+      "ratingAvg": 4.6,
+      "downloads": 1200000,
+      "ratings": [
+        { "name": "1 star", "count": 130 },
+        { "name": "2 star", "count": 210 },
+        { "name": "3 star", "count": 510 },
+        { "name": "4 star", "count": 1800 },
+        { "name": "5 star", "count": 2950 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app5.png",
+      "title": "CookVerse",
+      "companyName": "Taste Labs",
+      "id": 5,
+      "description": "Explore thousands of global recipes with AI meal planning and grocery lists.",
+      "size": 85,
+      "reviews": 8042,
+      "ratingAvg": 4.8,
+      "downloads": 2700000,
+      "ratings": [
+        { "name": "1 star", "count": 95 },
+        { "name": "2 star", "count": 130 },
+        { "name": "3 star", "count": 480 },
+        { "name": "4 star", "count": 2200 },
+        { "name": "5 star", "count": 5137 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app6.png",
+      "title": "LangEase",
+      "companyName": "EduSmart",
+      "id": 6,
+      "description": "Learn new languages interactively through games, stories, and quizzes.",
+      "size": 90,
+      "reviews": 11023,
+      "ratingAvg": 4.9,
+      "downloads": 3100000,
+      "ratings": [
+        { "name": "1 star", "count": 70 },
+        { "name": "2 star", "count": 160 },
+        { "name": "3 star", "count": 300 },
+        { "name": "4 star", "count": 2200 },
+        { "name": "5 star", "count": 8293 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app7.png",
+      "title": "NoteNest",
+      "companyName": "TechHive",
+      "id": 7,
+      "description": "A minimal note-taking app that syncs across all your devices.",
+      "size": 34,
+      "reviews": 3900,
+      "ratingAvg": 4.2,
+      "downloads": 870000,
+      "ratings": [
+        { "name": "1 star", "count": 250 },
+        { "name": "2 star", "count": 390 },
+        { "name": "3 star", "count": 760 },
+        { "name": "4 star", "count": 1150 },
+        { "name": "5 star", "count": 1350 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app8.png",
+      "title": "MindFlow",
+      "companyName": "CalmTech",
+      "id": 8,
+      "description": "Guided meditation and mindfulness app to reduce stress and anxiety.",
+      "size": 61,
+      "reviews": 9500,
+      "ratingAvg": 4.7,
+      "downloads": 2600000,
+      "ratings": [
+        { "name": "1 star", "count": 170 },
+        { "name": "2 star", "count": 220 },
+        { "name": "3 star", "count": 640 },
+        { "name": "4 star", "count": 3100 },
+        { "name": "5 star", "count": 5370 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app9.png",
+      "title": "WeatherWise",
+      "companyName": "SkyData Labs",
+      "id": 9,
+      "description": "Accurate real-time weather updates, forecasts, and severe alert notifications.",
+      "size": 42,
+      "reviews": 6700,
+      "ratingAvg": 4.4,
+      "downloads": 2100000,
+      "ratings": [
+        { "name": "1 star", "count": 240 },
+        { "name": "2 star", "count": 310 },
+        { "name": "3 star", "count": 780 },
+        { "name": "4 star", "count": 2200 },
+        { "name": "5 star", "count": 3170 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app10.png",
+      "title": "StreamHub",
+      "companyName": "VisionStream",
+      "id": 10,
+      "description": "Watch, share, and stream videos in HD quality without interruptions.",
+      "size": 125,
+      "reviews": 18400,
+      "ratingAvg": 4.6,
+      "downloads": 8200000,
+      "ratings": [
+        { "name": "1 star", "count": 540 },
+        { "name": "2 star", "count": 870 },
+        { "name": "3 star", "count": 2000 },
+        { "name": "4 star", "count": 5600 },
+        { "name": "5 star", "count": 9390 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app11.png",
+      "title": "QuizQuest",
+      "companyName": "MindSpark Games",
+      "id": 11,
+      "description": "Trivia game app to challenge your knowledge and compete with friends.",
+      "size": 77,
+      "reviews": 9400,
+      "ratingAvg": 4.8,
+      "downloads": 3300000,
+      "ratings": [
+        { "name": "1 star", "count": 90 },
+        { "name": "2 star", "count": 150 },
+        { "name": "3 star", "count": 600 },
+        { "name": "4 star", "count": 2800 },
+        { "name": "5 star", "count": 5760 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app12.png",
+      "title": "TravelMate",
+      "companyName": "ExploreMore",
+      "id": 12,
+      "description": "Plan trips, book hotels, and explore travel destinations globally.",
+      "size": 98,
+      "reviews": 11200,
+      "ratingAvg": 4.5,
+      "downloads": 5000000,
+      "ratings": [
+        { "name": "1 star", "count": 300 },
+        { "name": "2 star", "count": 480 },
+        { "name": "3 star", "count": 900 },
+        { "name": "4 star", "count": 3300 },
+        { "name": "5 star", "count": 6220 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app13.png",
+      "title": "SafePass",
+      "companyName": "LockGuard Systems",
+      "id": 13,
+      "description": "Password manager with AES-256 encryption and secure cloud sync.",
+      "size": 38,
+      "reviews": 6400,
+      "ratingAvg": 4.6,
+      "downloads": 1500000,
+      "ratings": [
+        { "name": "1 star", "count": 190 },
+        { "name": "2 star", "count": 250 },
+        { "name": "3 star", "count": 690 },
+        { "name": "4 star", "count": 2100 },
+        { "name": "5 star", "count": 3170 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app14.png",
+      "title": "GameForge Arena",
+      "companyName": "NextPlay Studios",
+      "id": 14,
+      "description": "Multiplayer gaming hub with leaderboard, achievements, and chat.",
+      "size": 150,
+      "reviews": 25200,
+      "ratingAvg": 4.7,
+      "downloads": 9500000,
+      "ratings": [
+        { "name": "1 star", "count": 650 },
+        { "name": "2 star", "count": 900 },
+        { "name": "3 star", "count": 2200 },
+        { "name": "4 star", "count": 7000 },
+        { "name": "5 star", "count": 14450 }
+      ]
+    },
+    {
+      "image": "https://cdn.example.com/app15.png",
+      "title": "ShopEase",
+      "companyName": "CommerceWave",
+      "id": 15,
+      "description": "All-in-one shopping app offering discounts, flash sales, and quick delivery.",
+      "size": 112,
+      "reviews": 17800,
+      "ratingAvg": 4.4,
+      "downloads": 7200000,
+      "ratings": [
+        { "name": "1 star", "count": 540 },
+        { "name": "2 star", "count": 750 },
+        { "name": "3 star", "count": 1900 },
+        { "name": "4 star", "count": 5000 },
+        { "name": "5 star", "count": 9610 }
+      ]
+    }
+  ]
+  
