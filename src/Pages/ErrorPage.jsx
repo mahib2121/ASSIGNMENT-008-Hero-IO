@@ -1,9 +1,9 @@
 import React from 'react';
-
+import img from '../assets/error-404.png'
 const ErrorPage = () => {
     return (
-        <div>
-            <h1>❌Error404 ❌</h1>
+        <div className='items-center'>
+            <img src={img} alt="" />
         </div>
     );
 };

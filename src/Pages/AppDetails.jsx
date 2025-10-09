@@ -39,8 +39,8 @@ const AppDetails = () => {
         size,
         ratings,
     } = singleApp;
-    const handleInstall = id => {
-        addToStoredDB(id)
+    const handleInstall = (id, e) => {
+        addToStoredDB(id, e)
     }
 
     return (
@@ -73,7 +73,7 @@ const AppDetails = () => {
                         </div>
                     </div>
 
-                    <button className="bg-green-500 text-white px-5 py-2 rounded-md font-semibold" onClick={() => handleInstall(id)}>
+                    <button className="bg-green-500 text-white px-5 py-2 rounded-md font-semibold" onClick={(e) => handleInstall(id, e)}>
                         Install Now ({size} MB)
                     </button>
                 </div>

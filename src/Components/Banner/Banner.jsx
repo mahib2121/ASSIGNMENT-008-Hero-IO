@@ -2,6 +2,7 @@ import React from "react";
 import heroImg from "../../assets/hero.png";
 import apple from "../../assets/appleStore.jpeg"
 import playStore from "../../assets/Playstorelogo.jpg"
+import { Link } from "react-router";
 const Banner = () => {
     return (
         <section className="bg-gray-50 py-16 flex flex-col items-center text-center relative overflow-hidden">
@@ -19,14 +20,18 @@ const Banner = () => {
 
             {/* Buttons */}
             <div className="flex flex-wrap justify-center gap-4 mt-8">
-                <button className="flex items-center gap-2 bg-white border px-5 py-2 rounded-md shadow hover:shadow-lg transition">
-                    <img src={playStore} alt="Google Play" className="w-5 h-5" />
-                    <span className="font-medium">Google Play</span>
-                </button>
-                <button className="flex items-center gap-2 bg-white border px-5 py-2 rounded-md shadow hover:shadow-lg transition">
-                    <img src={apple} alt="App Store" className="w-5 h-5" />
-                    <span className="font-medium">App Store</span>
-                </button>
+                <Link to='https://play.google.com/'>
+                    <button className="flex items-center gap-2 bg-white border px-5 py-2 rounded-md shadow hover:shadow-lg transition">
+                        <img src={playStore} alt="Google Play" className="w-5 h-5" />
+                        <span className="font-medium">Google Play</span>
+                    </button>
+                </Link>
+                <Link to='https://www.apple.com/app-store/'>
+                    <button className="flex items-center gap-2 bg-white border px-5 py-2 rounded-md shadow hover:shadow-lg transition">
+                        <img src={apple} alt="App Store" className="w-5 h-5" />
+                        <span className="font-medium">App Store</span>
+                    </button>
+                </Link>
             </div>
 
             {/* Main Hero Image */}

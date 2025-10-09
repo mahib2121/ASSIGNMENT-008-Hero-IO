@@ -15,6 +15,7 @@ const addToStoredDB = (id) => {
     } else {
         storedAppData.push(id);
         localStorage.setItem("installList", JSON.stringify(storedAppData));
+        event.target.textContent = "Installed";
     }
 };
 

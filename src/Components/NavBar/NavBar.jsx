@@ -3,6 +3,8 @@ import { Link } from "react-router";
 import logo from "../../assets/logo.png";
 
 const NavBar = () => {
+
+
     return (
         <div className="navbar bg-base-100 shadow-md px-4 sm:px-6 sticky top-0 z-50 flex justify-between items-center flex-wrap">
             {/* Left */}
@@ -39,9 +41,11 @@ const NavBar = () => {
 
             {/* Right */}
             <div>
-                <button className="btn btn-sm bg-blue-500 hover:bg-green-600 text-white rounded-lg">
-                    Contribute
-                </button>
+                <Link to="https://github.com/mahib2121">
+                    <button className="btn btn-sm bg-blue-500 hover:bg-green-600 text-white rounded-lg">
+                        Contribute
+                    </button>
+                </Link>
             </div>
         </div>
     );
