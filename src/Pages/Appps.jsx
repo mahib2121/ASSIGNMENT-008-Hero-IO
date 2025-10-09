@@ -1,6 +1,7 @@
 
 import React, { Suspense, useEffect, useState } from 'react';
 import AppS from './AppS';
+import { Link } from 'react-router';
 
 const Appps = () => {
     const [allApps, setAllApps] = useState([]);
@@ -29,6 +30,13 @@ const Appps = () => {
                     ))}
                 </div>
             </Suspense>
+            <Link to='/AllApps'>
+                <div className="flex items-center justify-center ">
+                    <button className="btn btn-sm bg-blue-500 hover:bg-green-600 text-white rounded-lg">
+                        Show All
+                    </button>
+                </div>
+            </Link>
         </div>
     );
 };
