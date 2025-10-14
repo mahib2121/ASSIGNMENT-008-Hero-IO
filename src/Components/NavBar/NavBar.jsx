@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router";
+import { Link, Links } from "react-router";
 import logo from "../../assets/logo.png";
 
 const NavBar = () => {
@@ -44,6 +44,17 @@ const NavBar = () => {
                 <Link to="https://github.com/mahib2121">
                     <button className="btn btn-sm bg-blue-500 hover:bg-green-600 text-white rounded-lg">
                         Contribute
+                    </button>
+                </Link>
+                <Link to='/login'>
+                    <button className="btn btn-sm bg-blue-500 hover:bg-green-600 text-white rounded-lg">
+                        Login
+                    </button>
+                </Link>
+
+                <Link to='/register'>
+                    <button className="btn btn-sm bg-blue-500 hover:bg-green-600 text-white rounded-lg">
+                        Regsiter
                     </button>
                 </Link>
             </div>

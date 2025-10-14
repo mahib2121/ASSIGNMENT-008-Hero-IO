@@ -7,6 +7,10 @@ const getStoredApp = () => {
     }
 };
 
+const removeId = (id) => {
+    localStorage.removeItem(id)
+}
+
 const addToStoredDB = (id) => {
     const storedAppData = getStoredApp();
 
@@ -19,4 +23,6 @@ const addToStoredDB = (id) => {
     }
 };
 
-export { addToStoredDB, getStoredApp };
+export { addToStoredDB, getStoredApp, removeId };
+
+

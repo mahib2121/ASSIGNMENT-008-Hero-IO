@@ -2,6 +2,7 @@ import React from 'react';
 import NavBar from '../Components/NavBar/NavBar';
 import { Outlet } from 'react-router';
 import Footer from '../Components/Footer/Footer';
+import { ToastContainer } from 'react-toastify';
 
 const Root = () => {
     return (
@@ -10,6 +11,7 @@ const Root = () => {
                 <NavBar></NavBar>
                 <Outlet></Outlet>
                 <Footer></Footer>
+                <ToastContainer position="top-center" autoClose={1500} />
             </div>
         </div>
     );

@@ -6,6 +6,8 @@ import Home from '../Pages/Home';
 import AllApps from '../Pages/AllApps';
 import AppDetails from '../Pages/AppDetails';
 import InstallList from '../Pages/InstallList';
+import Registor from '../Pages/Registor';
+import LoginPage from '../Pages/LoginPage';
 
 
 export const router = createBrowserRouter([
@@ -35,6 +37,14 @@ export const router = createBrowserRouter([
                 path: '/installation',
                 Component: InstallList
 
+            },
+            {
+                path: "/register",
+                Component: Registor
+            },
+            {
+                path: "/login",
+                Component: LoginPage
             }
 
         ]

@@ -1,10 +1,14 @@
 import React from 'react';
+import { removeId } from '../Utility/AddtoStore';
 
 const InstallPage = ({ singleApp }) => {
     if (!singleApp) return null;
 
-    const { title, companyName, ratingAvg, downloads, size, image } = singleApp;
+    const { title, companyName, ratingAvg, downloads, size, image, id } = singleApp;
 
+    const Handledelete = (id) => {
+        removeId(id)
+    }
     return (
         <div className="flex items-center justify-between py-3 border-b border-gray-100 last:border-b-0">
             {/* Left Section: Icon and Details */}
@@ -39,7 +43,8 @@ const InstallPage = ({ singleApp }) => {
             </div>
 
             {/* Right Section: Uninstall Button */}
-            <button className="bg-green-500 hover:bg-red-600 text-white font-medium py-1.5 px-4 rounded transition duration-150 ease-in-out flex-shrink-0">
+            <button className="bg-green-500 hover:bg-red-600 text-white font-medium py-1.5 px-4 rounded transition duration-150 ease-in-out flex-shrink-0"
+                onClick={() => Handledelete(id)}>
                 Uninstall
             </button>
         </div>
@@ -47,3 +52,6 @@ const InstallPage = ({ singleApp }) => {
 };
 
 export default InstallPage;
+
+
+
